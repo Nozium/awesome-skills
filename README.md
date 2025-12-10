@@ -1,0 +1,2 @@
+# awesome-skills
+skills を使ったユースケースについて定期的にDeepResearchを行うとともに、CCAで実行可能なものについて評価し、Extentionのセキュリティチェックのようなものを自動で行う。
